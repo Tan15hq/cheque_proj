@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "234289842186",
+    "project_id": "chequeapp-2443b",
+    "storage_bucket": "chequeapp-2443b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234289842186:android:19911051176dec8d5277f3",
+        "android_client_info": {
+          "package_name": "com.example.cheque_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "234289842186-nnngkdprsginoi26hjshd9s7ksulgij9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cheque_app",
+            "certificate_hash": "da56f42d835805e7f160b6c1ba385bb33ad8f8d4"
+          }
+        },
+        {
+          "client_id": "234289842186-3kna0quadi5vebi2d6aas1urlphv3qhj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaufJhBDIYK2yrtMXOrnj181q58NP3dCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "234289842186-3kna0quadi5vebi2d6aas1urlphv3qhj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
